@@ -28,3 +28,14 @@ The system provides the following features:
 ### Project Objective
 
 The main objective of this project is to demonstrate how warehouse inventory operations can be implemented using 8086 Assembly Language. It applies fundamental concepts of COAL, including conditional processing, arithmetic operations, memory management, and input/output handling.
+
+
+## How to Run
+
+1. Download or clone this repository.
+2. Open the `.asm` file in EMU8086.
+3. Compile the program.
+4. Run the compiled program.
+5. Use the on-screen menu to manage warehouse inventory.
+
+**Note:** EMU8086 is required to assemble and execute this 8086 Assembly Language project.
